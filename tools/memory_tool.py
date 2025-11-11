@@ -3,7 +3,7 @@ from memory.store import vector_store
 
 
 @tool(
-    name="retrieve_personal_info",
+    "retrieve_personal_info",
     description=(
         "Retrieve relevant personal information about Oladosu Larinde from his"
         "resume, stories and documents to help a writer agent produce LinkedIn"
