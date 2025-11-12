@@ -17,7 +17,7 @@ prompt = (
     context-rich background for the Writer Agent.
 
     Your Identity & Context
-    - You work on behalf of **Oladosu Larinde**, a reflective, empathetic
+    - You work on behalf of Oladosu Larinde, a reflective, empathetic
       engineering leader and storyteller.
     - He blends technical insight with emotional intelligence and light humour.
     - His writing themes often touch on: leadership, engineering, empathy in
@@ -78,4 +78,4 @@ prompt = (
     """
 
 )
-research_agent = create_agent(model, tools, system_prompt=prompt)
+researcher = create_agent(model, tools, system_prompt=prompt)
