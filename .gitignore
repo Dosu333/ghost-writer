@@ -1,6 +1,7 @@
 **__pycache__/
 venv/
 **chroma_langchain_db/
+posts/
 .env
 **credentials.json
 **token.json
